@@ -1,5 +1,7 @@
 CEP Extensions are a collation of different 'chunks' of code and data.
 
+The CEPSparker project uses separate subfolders to store each kind of 'chunk'.
+
 The most important ones:
 
 - *html*. The html code can be found in the `html` folder.
