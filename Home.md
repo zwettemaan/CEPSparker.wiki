@@ -5,7 +5,7 @@
 [A Whirlwind Tour on Mac](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Mac)    
 [A Whirlwind Tour on Windows](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Windows)    
 
-## Debugging
+# Overall Structure
 
 Extensions are a collation of different 'chunks' of code and data.
 
