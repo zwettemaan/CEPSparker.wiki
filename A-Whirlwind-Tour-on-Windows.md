@@ -58,7 +58,7 @@ In this shell, type
 ```
 localDebugInstall
 ```  
-which will launch the Windows\localDebugInstall.bat script. 
+followed by the &lt;Enter&gt; key, which will launch the Windows\localDebugInstall.bat script. 
 
 First, this script will set the CEP debug flag on your computer, which allows you to run 
 the extension without having a proper code signature.
