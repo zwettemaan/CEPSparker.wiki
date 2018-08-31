@@ -11,8 +11,3 @@
 # Documentation
 
 [Overall Structure](https://github.com/zwettemaan/CEPSparker/wiki/Overall-Structure)
-
-
-### Debugging JavaScript Code
-
-### Debugging ExtendScript Code
