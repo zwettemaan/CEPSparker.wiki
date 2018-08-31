@@ -7,7 +7,7 @@
 
 # Overall Structure
 
-Extensions are a collation of different 'chunks' of code and data.
+CEP Extensions are a collation of different 'chunks' of code and data.
 
 The most important ones:
 
