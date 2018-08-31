@@ -11,17 +11,17 @@ administrative permissions.
 
 To make it easier to get such a shell, there is a double-clickable file
 called
-
-  Windows\sudo.bat
-  
+```
+Windows\sudo.bat
+```
 in the CEPSparker project folder.
 
 # Generate the project from the templates
 
 Double-click the
- 
-    Windows\CEPSparkerConfig.exe
-
+``` 
+Windows\CEPSparkerConfig.exe
+```
 icon. You will now be presented with a table where you can configure some important values. 
 
 If you're only trying things out, you can leave all options unchanged and click 'Generate' 
@@ -47,17 +47,17 @@ make sure to use a different port number (e.g. 8889, 8890, 8891...) for each pan
 # Install the extension
 
 From Windows Explorer, double-click the 
-
-    Windows\sudo.bat
-    
+```
+Windows\sudo.bat
+```    
 script to start a shell with administrative permissions.
 
 The current directory should be set to the Windows CEPSparker Windows subdirectory.
 
 In this shell, type 
-
-  localDebugInstall
-  
+```
+localDebugInstall
+```  
 which will launch the Windows\localDebugInstall.bat script. 
 
 First, this script will set the CEP debug flag on your computer, which allows you to run 
