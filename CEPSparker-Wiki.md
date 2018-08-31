@@ -2,6 +2,6 @@ Welcome to the CEPSparker wiki!
 
 # Cookbooks
 
-[A Whirlwind Tour on Mac](whirlmac)
-[A Whirlwind Tour on Windows](whirlwin)
+[A Whirlwind Tour on Mac](A Whirlwind Tour on Mac)
+[A Whirlwind Tour on Windows](A Whirlwind Tour on Windows)
 
