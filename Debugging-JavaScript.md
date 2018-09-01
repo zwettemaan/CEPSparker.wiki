@@ -4,8 +4,8 @@ For this cookbook, you need to have InDesign CC 20xx installed.
 
 You also need to complete the 'whirlwind tour' cookbook on Mac or Windows.
 
-[Whirlwind tour on Mac](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Mac)    
-[Whirlwind Tour On Windows](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Windows)    
+[Whirlwind Tour on Mac](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Mac)    
+[Whirlwind Tour on Windows](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Windows)    
 
 Once you've gone through one of these two cookbooks, you will have a debuggable version of the CEPSparker dummy extension installed in Adobe InDesign CC 20xx
 
@@ -56,5 +56,33 @@ Point your Chrome browser or cefclient to http://localhost:8888
 (note: oftentimes, the http: prefix cannot be omitted. And it is _http_, not _https_).
 
 If you changed the number from 8888 into something else during the whirlwind tour cookbook, you would replace the 8888 value with whatever value you picked.
+
+## Debugger gone bad
+
+Below what it looks like when I use Chrome and InDesign CC 2015. 
+
+At first it looks OK:
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr002.png" width="400">
+
+but when I click 'index.html' the screen gets all jumbled up and nothing works properly when clicked.
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr001.png" width="400">
+
+## Debugger working properly
+
+Switching to cefclient works:
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc001.png" width="400">
+
+and when I click 'index.html':
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc002.png" width="400">
+
+which shows the console tab. 
+
+If you did not end up on the Console tab, click 'Console' in the top bar.
+
+## Exploring the console
 
 
