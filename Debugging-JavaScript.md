@@ -47,10 +47,14 @@ https://github.com/Adobe-CEP/CEP-Resources/tree/master/CEP_8.x
 
 Start InDesign (any version from CC 2014 onwards should work). 
 
+With InDesign running, select the _Window - Extensions - Rorohiko CEP Sparker_ menu item to activate the extension.
+
+The panel should become visible, and the extension is up and running now.
+
 Point your Chrome browser or cefclient to http://localhost:8888
 
 (note: oftentimes, the http: prefix cannot be omitted. And it is _http_, not _https_).
 
-You would replace 8888 with whatever port you used in the _CEPSparkerConfig_ configuration screen, if you changed the number from 8888 into something else.
+If you changed the number from 8888 into something else during the whirlwind tour cookbook, you would replace the 8888 value with whatever value you picked.
 
-With InDesign running, select the _Window - Extensions - Rorohiko CEP Sparker_ menu item to 
+
