@@ -83,6 +83,16 @@ which shows the console tab.
 
 If you did not end up on the Console tab, click 'Console' in the top bar.
 
+## Viewing the source code
+
+To view the source code, click 'Sources' at the top.
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc003.png" width="400">
+
+If the left-hand sidebar is not disclosed, you might need to click a little disclosure element near the top.
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc004.png" width="400">
+
 ## Exploring the console
 
 
