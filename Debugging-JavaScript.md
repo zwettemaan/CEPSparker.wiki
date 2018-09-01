@@ -97,7 +97,11 @@ Explore the JavaScript source code under `js` and under `shared_js_jsx`.
 
 Notice that the CEPSparker setup has used a 4-letter variable SPRK for a global 'container'.
 
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc005.png" width="400">
+
 Nearly all functions, global constants and settings will be stored in this container.
+
+Doing this reduces the chances of inadvertent name clashes with any other libraries that might be used.
 
 ## Exploring the console
 
