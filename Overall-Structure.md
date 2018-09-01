@@ -19,6 +19,8 @@ The CEPSparker project uses separate subfolders to store each kind of 'chunk'.
 
 The 'live' version of this file in the extensions folder is actually called `.debug` (with a leading period in the name) which makes it invisible in the Mac Finder.
 
-To avoid hard-to-understand issues, the CEPSparker project uses the name `debug` for this file (no leading period), and then uses a symbolic link/junction to make the file appear as `.debug` to the application, while at the same time being accessible as `debug` in the project folder.
+To avoid hard-to-understand issues, the CEPSparker project uses the name `debug` for this file (no leading period), and then uses a symbolic link/junction to make the file appear as `.debug` to the target application, while at the same time being accessible as `debug` in the project folder.
+
+Because the files are linked, you can simply edit the `debug` file in the project folder if you want to change the port number - the `.debug` file is just a symbolic link back to the `debug` file, so any changes you make will be picked up on restart of the target app.
 
 
