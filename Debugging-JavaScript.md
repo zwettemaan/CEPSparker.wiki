@@ -63,8 +63,9 @@ Below what it looks like when I use Chrome and InDesign CC 2015.
 
 At first it looks OK:
 
-[[images/chr001.png]]
+!(Chrome Start Debugging)[images/chr002.png]{:width="200px"}
 
 but when I click 'index.html' the screen gets all jumbled up and nothing works properly when clicked.
 
+[[images/chr001.png]]
 
