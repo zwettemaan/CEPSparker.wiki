@@ -93,6 +93,24 @@ If the left-hand sidebar is not disclosed, you might need to click a little disc
 
 <img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc004.png" width="400">
 
+Explore the JavaScript source code under `js` and under `shared_js_jsx`.
+
+Notice that the CEPSparker setup has used a 4-letter variable SPRK for a global 'container'.
+
+Nearly all functions, global constants and settings will be stored in this container.
+
 ## Exploring the console
+
+Switch back to the console by clicking 'Console' near the top.
+
+In the console, you can type JavaScript expressions and commands, and they will be executed. 
+
+This is a powerful tool for inspecting and tweaking things during a debug session.
+
+Type
+```
+SPRK
+```
+followed by the &lt;Enter&gt; key.
 
 
