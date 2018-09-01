@@ -115,6 +115,12 @@ Type
 ```
 SPRK
 ```
-followed by the &lt;Enter&gt; key.
+followed by the &lt;Enter&gt; key. This evaluates the global variable SPRK:
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc006.png" width="400">
+
+By clicking the disclosure triangles, you can inspect the contents of SPRK.
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc007.png" width="400">
 
 
