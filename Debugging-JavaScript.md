@@ -1,9 +1,55 @@
-For this cookbook, you need to complete the 'whirlwind tour' on Mac or Windows.
+# Setup
 
+For this cookbook, you need to have InDesign CC 20xx installed.
+
+You also need to complete the 'whirlwind tour' cookbook on Mac or Windows.
 
 [Whirlwind tour on Mac](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Mac)    
 [Whirlwind Tour On Windows](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Windows)    
 
-Once you've gone through one of these two cookbooks, you will have a debuggable version of the CEPSparker dummy extension installed. 
+Once you've gone through one of these two cookbooks, you will have a debuggable version of the CEPSparker dummy extension installed in Adobe InDesign CC 20xx
 
-This cookbook continues on after the whirlwind tour cookbook.
+This debugger cookbook continues on after the whirlwind tour cookbook.
+
+# Debugger
+
+The JavaScript code in the CEP panel can be debugged using a Chrome-based browser.
+
+Sadly enough, there is not a single Chrome-based browser app which will debug all versions of CEP. There are a number of bugs, incompatibilities and other shortcomings that make certain versions of CEP incompatible with certain versions of Chrome-based browsers.
+
+Depending on the target app and the version of the target app, you need to use one 
+of multiple Chrome-derivatives.
+
+The standard Google Chrome often does not work, and I find myself trying multiple 
+Chrome-based browsers, until I find one that works.
+
+The 'Adobe-CEP' area on GitHub contains versions of *cefclient*, and the 
+cookbooks provided with various CEP versions sometimes also contain some tips and tricks
+to handle debugger issues.
+
+Typical issue are blank windows, or garbled windows, when trying to start
+a debug session.
+
+I tend to build a collection of Chrome-based browsers, and try one after the other until I find one that works.
+
+Some links to other Chrome-based browsers to try:
+
+https://www.chromium.org/getting-involved/download-chromium    
+https://www.google.com/intl/en/chrome/browser/canary.html    
+
+For cefclient: look for .zip files in:
+
+https://github.com/Adobe-CEP/CEP-Resources/tree/master/CEP_6.x    
+https://github.com/Adobe-CEP/CEP-Resources/tree/master/CEP_7.x    
+https://github.com/Adobe-CEP/CEP-Resources/tree/master/CEP_8.x    
+
+# Debugging
+
+Start InDesign (any version from CC 2014 onwards should work). 
+
+Point your Chrome browser or cefclient to http://localhost:8888
+
+(note: oftentimes, the http: prefix cannot be omitted. And it is _http_, not _https_).
+
+You would replace 8888 with whatever port you used in the _CEPSparkerConfig_ configuration screen, if you changed the number from 8888 into something else.
+
