@@ -53,3 +53,4 @@ Point your Chrome browser or cefclient to http://localhost:8888
 
 You would replace 8888 with whatever port you used in the _CEPSparkerConfig_ configuration screen, if you changed the number from 8888 into something else.
 
+With InDesign running, select the _Window - Extensions - Rorohiko CEP Sparker_ menu item to 
