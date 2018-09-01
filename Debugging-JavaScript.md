@@ -77,8 +77,12 @@ Switching to cefclient works:
 
 and when I click 'index.html':
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc001.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc002.png" width="400">
 
 which shows the console tab. 
 
-If you did not end up on the Console tab, click 'Console' on the top bar.
+If you did not end up on the Console tab, click 'Console' in the top bar.
+
+## Exploring the console
+
+
