@@ -57,4 +57,14 @@ Point your Chrome browser or cefclient to http://localhost:8888
 
 If you changed the number from 8888 into something else during the whirlwind tour cookbook, you would replace the 8888 value with whatever value you picked.
 
+## Debugger gone bad
+
+Below what it looks like when I use Chrome and InDesign CC 2015. 
+
+At first it looks OK:
+
+[[images/chr001.png]]
+
+but when I click 'index.html' the screen gets all jumbled up and nothing works properly when clicked.
+
 
