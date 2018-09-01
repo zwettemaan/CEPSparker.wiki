@@ -63,9 +63,9 @@ Below what it looks like when I use Chrome and InDesign CC 2015.
 
 At first it looks OK:
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr002.png" width="200">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr002.png" width="400">
 
 but when I click 'index.html' the screen gets all jumbled up and nothing works properly when clicked.
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr001.png" width="200">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr001.png" width="400">
 
