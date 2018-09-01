@@ -69,3 +69,16 @@ but when I click 'index.html' the screen gets all jumbled up and nothing works p
 
 <img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr001.png" width="400">
 
+## Debugger working properly
+
+Switching to cefclient works:
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc001.png" width="400">
+
+and when I click 'index.html':
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/cefc001.png" width="400">
+
+which shows the console tab. 
+
+If you did not end up on the Console tab, click 'Console' on the top bar.
