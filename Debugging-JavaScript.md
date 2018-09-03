@@ -2,7 +2,7 @@
 
 For this cookbook, you need to have InDesign CC 20xx installed.
 
-You also need to complete the 'whirlwind tour' cookbook on Mac or Windows.
+You also need to complete the 'whirlwind tour' cookbook on Mac or Windows, so we have a sample panel to debug.
 
 [Whirlwind Tour on Mac](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Mac)    
 [Whirlwind Tour on Windows](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Windows)    
