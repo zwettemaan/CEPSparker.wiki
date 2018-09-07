@@ -14,5 +14,5 @@
 
 # Documentation
 
-[Overall Structure](https://github.com/zwettemaan/CEPSparker/wiki/Overall-Structure)
+[Overall Structure](https://github.com/zwettemaan/CEPSparker/wiki/Overall-Structure)    
 [What sets CEPSparker Apart?](https://github.com/zwettemaan/CEPSparker/wiki/What-sets-CEPSparker-apart%3F)
