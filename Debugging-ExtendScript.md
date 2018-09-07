@@ -92,3 +92,24 @@ After running:
 
 Now that the ExtendScript engine has been created, you can switch back to InDesign and launch the panel via the _Window - Extensions - Rorohiko CEP Sparker_ menu item.
 
+### Launch the CEP debugger
+
+To show that it all works, we'll now launch the CEP debugger. Depending on the version of InDesign you're using this might be cefclient, Chrome, Chromium, or Chrome Canary.
+
+In my sample setup, I am using InDesign CC 2018, which works OK with standard Chrome as of this writing.
+
+I launch Chrome, and visit
+```
+http://localhost:8888
+```
+Then click on the index.html link. 
+
+Switch to the console.
+
+To verify all works well, type SPRK&lt;Enter&gt;
+
+You should see the SPRK global and be able to inspect it.
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr003.png" width="400">
+
+
