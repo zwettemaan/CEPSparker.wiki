@@ -77,7 +77,7 @@ If no script window opens (e.g. 'Source1'), create a new, empty script (File - N
 
 Then pick the proper InDesign target application from the top-left popup menu.
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk001.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk001.png" width="600">
 
 #### Load the main .jsx file in ESTK
 
@@ -87,7 +87,7 @@ In other panels, it might have a different name.
 
 If unsure, look at your manifest file to determine what ExtendScript file will be run by the panel.
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/manif001.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/manif001.png" width="600">
 
 Open this file in ExtendScript Toolkit.
 
@@ -131,11 +131,11 @@ Nothing much will seem to happen, but after you run, an engine with the correct 
 
 Before running:
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk002.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk002.png" width="600">
 
 After running:
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk003.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk003.png" width="600">
 
 ### Launch the panel
 
@@ -149,7 +149,7 @@ As a result, ESTK will not 'map' the breakpoints we might want to add to the sou
 
 To correct that we need to re-run the main jsx file from ESTK.
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk006.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk006.png" width="600">
 
 In this whole process, the main jsx file will be run three times.
 
@@ -171,13 +171,13 @@ To verify all works well, type SPRK&lt;Enter&gt;
 
 You should see the SPRK global and be able to inspect it.
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr003.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr003.png" width="600">
 
 ### Add a breakpoint in ExtendScript
 
 Open the file utils.jsx in ESTK and put a breakpoint on the first line of the SPRK.logMessage function:
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk004.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk004.png" width="600">
 
 ### Trigger the breakpoint from CEP/JavaScript
 
@@ -187,13 +187,13 @@ SPRK.csInterface.evalScript('SPRK.logMessage("hello")');
 ```
 followed by &lt;Enter&gt;
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr004.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr004.png" width="600">
 
 This causes the CEP JavaScript environment to make a call into the ExtendScript environment.
 
 The breakpoint in ESTK should be triggered.
 
-<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr005.png" width="400">
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk005.png" width="600">
 
 ## Conclusion
 
