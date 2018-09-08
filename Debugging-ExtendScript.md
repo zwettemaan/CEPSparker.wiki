@@ -1,3 +1,5 @@
+The information below is mostly based on a 'guessed' understanding of how things might work. My assumptions might be proven wrong, but for the time being, this works for me.
+
 # In short
 
 Debugging ExtendScript that is embedded inside of a CEP panel is not straightforward.
@@ -65,11 +67,11 @@ If the CEPSparker panel shows up (because you left it visible last time you exit
 
 The main thing is: after InDesign finished launching, the CEPSparker panel should _not_ be visible. If the panel runs when InDesign loads, we lose control over the ExtendScript engine and it ends up being non-debuggable.
 
-## Launch ExtendScript Toolkit
+### Launch ExtendScript Toolkit
 
 Double-click ExtendScript Toolkit. 
 
-### Set the correct target app
+#### Set the correct target app
 
 If no script window opens (e.g. 'Source1'), create a new, empty script (File - New JavaScript).
 
@@ -77,7 +79,7 @@ Then pick the proper InDesign target application from the top-left popup menu.
 
 <img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk001.png" width="400">
 
-### Load the main .jsx file in ESTK
+#### Load the main .jsx file in ESTK
 
 In our default CEPSparker panel, the file is the hostscript.jsx file.
 
@@ -89,7 +91,7 @@ If unsure, look at your manifest file to determine what ExtendScript file will b
 
 Open this file in ExtendScript Toolkit.
 
-### Make sure the file loads in the panel engine
+#### Make sure the file loads in the panel engine
 
 Notice that at the top of the file there is a line
 ```
@@ -109,7 +111,7 @@ For other panels, you'll need to consult the manifest. Find the extension ID (e.
 
 Add a #targetengine line to the top of your main script (e.g. `#targetengine MyPanelID_Engine_Id`)
 
-### Debuggable vs. non-debuggable engines
+#### Debuggable vs. non-debuggable engines
 
 InDesign has two types of ExtendScript engines: debuggable and non-debuggable. 
 
@@ -121,7 +123,7 @@ By running a script from ExtendScript Toolkit _before_ the CEP panel runs it, we
 
 The engine carries the same name as the engine that is used by the CEP panel, and hence we'll end up with a debuggable engine being used by the panel.
 
-### Set up a debuggable engine for the panel
+#### Set up a debuggable engine for the panel
 
 Run the main jsx file from the ExtendScript toolkit. 
 
@@ -169,4 +171,29 @@ You should see the SPRK global and be able to inspect it.
 
 <img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr003.png" width="400">
 
+### Add a breakpoint in ExtendScript
+
+Open the file utils.jsx in ESTK and put a breakpoint on the first line of the SPRK.logMessage function:
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk004.png" width="400">
+
+### Trigger the breakpoint from CEP/JavaScript
+
+Switch back to your Chrome-based debugger console, and type the following command:
+```
+SPRK.csInterface.evalScript('SPRK.logMessage("hello")');
+```
+followed by &lt;Enter&gt;
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr004.png" width="400">
+
+This causes the CEP JavaScript environment to make a call into the ExtendScript environment.
+
+The breakpoint in ESTK should be triggered.
+
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/chr005.png" width="400">
+
+## Conclusion
+
+By jumping through a few hoops, we can use a chrome-based debugger side by side with ESTK and debug both ends of a CEP-based panel.
 
