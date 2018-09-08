@@ -149,6 +149,8 @@ As a result, ESTK will not 'map' the breakpoints we might want to add to the sou
 
 To correct that we need to re-run the main jsx file from ESTK.
 
+<img src="https://github.com/zwettemaan/CEPSparker/wiki/images/estk006.png" width="400">
+
 In this whole process, the main jsx file will be run three times.
 
 ### Launch the CEP debugger
