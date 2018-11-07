@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-[The Lie of the Land: stuff you need to understand](https://github.com/zwettemaan/CEPSparker/wiki/The-Lie-Of-The-Land)
+[The Lie of the Land: stuff you need to understand](https://github.com/zwettemaan/CEPSparker/wiki/The-Lie-Of-The-Land)    
 [A Whirlwind Tour on Mac](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Mac)    
 [A Whirlwind Tour on Windows](https://github.com/zwettemaan/CEPSparker/wiki/A-Whirlwind-Tour-on-Windows)  
 
