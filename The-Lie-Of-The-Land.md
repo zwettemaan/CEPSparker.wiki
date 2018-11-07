@@ -62,3 +62,8 @@ In this complicated picture there is a lot of room for confusion:
 - One of the engines is single-threading: while you run an ExtendScript the app becomes unresponsive. The other engine lives in a separate process, and only interacts with the app via asynchronous calls and callbacks.
 - One of the engines is inward facing, the other is outward facing
 - The UI handled by the JavaScript is framed into a UI frame or panel which is handled by the app.
+
+This last point leads to situations where a JavaScript can call into ExtendScript, which in turn makes the app unresponsive until the script returns, which in turn freezes the 'frame' around the JavaScript UI.
+
+So even though the JavaScript engine itself is in a separate process, the UI can still be 'frozen' because it is locked up when an ExtendScript script runs.
+
