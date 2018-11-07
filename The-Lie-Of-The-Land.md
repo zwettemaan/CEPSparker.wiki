@@ -37,6 +37,8 @@ Running ExtendScript is a synchronous process: the app is non-responsive while t
 
 JavaScript is 'outward facing': its main purpose in life is to handle a UI (User Interface) in a browser-based environment. 
 
+It manages a 'standard' HTML/CSS/JavaScript browser DOM (Document Object Model)
+
 This UI is then captured and shoehorned into a panel or dialog which in turn is managed by the app.
 
 The app manages the 'frame' of the UI (e.g. as a panel, as a dialog...)
