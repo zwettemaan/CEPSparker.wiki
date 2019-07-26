@@ -20,7 +20,7 @@ Because logging a message is handled differently in JavaScript and ExtendScript,
 
 The idea is to minimize the amount such 'context-specific' functions, and try to write code that can be shared between both environments. Only low-level functions should exist in two versions, higher-level functions should use shared code.
 
-4) Care is taken to avoid duplication of the extension for debugging. 
+4) Care is taken to avoid duplication of the extension source code for debugging. 
 
 There is only ONE copy of the source code. When debugging, there is no second copy floating around. 
 
