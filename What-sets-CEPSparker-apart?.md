@@ -8,7 +8,9 @@ But a few notice-worthy traits set CEPSparker apart:
 
 These scripts serve as a way to document the underlying mechanisms of CEP development and help build an understanding of the many moving parts of a CEP panel. 
 
-I purposely try to avoid 'magic' stuff. 'Magic' stuff works great, but unless you fully understand the magic, you can end up on the creek without a paddle: it shields the developer from a much-needed understanding of the low-level mechanisms. You need to understand what is going on in order to be a better CEP developer.
+I purposely try to avoid 'magic' stuff. 'Magic' stuff works great, but unless you fully understand the magic, you can end up on the creek without a paddle. 
+
+'Magic' shields the developer from a much-needed understanding of the low-level mechanisms. You need to understand what is going on in order to be a better CEP developer.
 
 So, instead of hiding the complexities, I try to show them, while at the same time automating common tasks.
 
