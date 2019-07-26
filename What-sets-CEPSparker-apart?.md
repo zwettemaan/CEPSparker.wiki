@@ -2,6 +2,8 @@ CEPSparker is but one of the many starters or frameworks available for getting s
 
 But a few notice-worthy traits set CEPSparker apart:
 
+0) You can get to 'Hello World' in five minutes, pretty much.
+
 1) Care is taken to avoid duplication of the extension for debugging. 
 
 There is only ONE copy of the source code. When debugging, there is no second copy floating around. 
