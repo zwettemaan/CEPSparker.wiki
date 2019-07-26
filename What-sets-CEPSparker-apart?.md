@@ -1,4 +1,6 @@
-There are a few notice-worthy traits to CEPSparker:
+CEPSparker is but one of the many starters or frameworks available for getting started with creating panels and extensions for Adobe Creative Cloud apps.
+
+But a few notice-worthy traits set CEPSparker apart:
 
 1) Care is taken to avoid duplication of the extension for debugging. 
 
