@@ -4,7 +4,7 @@ But a few notice-worthy traits set CEPSparker apart:
 
 1) You can get to 'Hello World' in five minutes, pretty much. No need to install anything beyond the Adobe Creative Cloud and a good text editor.
 
-When I want to get started in an unfamiliar development environment, I want to be able to 'just run something' and then poke and prod and break and single step the thing. And I want to be able to go back and start over quickly and easily, as I figure things out. CEPSparker is built with that in mind.
+When I want to get started in an unfamiliar development environment, I want to be able to 'just run something' and then poke and prod and break and single step the thing. And I want to be able to go back and start over cleanly, quickly and easily, as I figure things out. CEPSparker is built with that in mind.
 
 2) All the developer-tasks, like 'clean', 'debug',... are automated using human-readable, simple command line scripts. Mac and Windows versions are available.
 
