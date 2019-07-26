@@ -38,8 +38,8 @@ I hate these invisible (on Mac) .debug files.
 
 The same trick that I use to avoid duplicating the extension for debugging is also allows me to make 'debug' a visible file.
 
-The 'debug version' of the extension contains a symbolic link called `.debug`. 
+The 'debug version' of the extension contains a symbolic link called `.debug` (a leading '.' in the name). 
 
-This links to the actual file called `debug`. 
+This links to the actual file called `debug` (no leading '.' in the name).
 
 That way, the Creative Cloud target app 'sees' what it wants to see (.debug) and the developer can also see what they want to see (debug) and both files are the same.
