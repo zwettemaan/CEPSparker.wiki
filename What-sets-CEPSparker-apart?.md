@@ -4,7 +4,7 @@ But a few notice-worthy traits set CEPSparker apart:
 
 1) You can get to 'Hello World' in five minutes, pretty much. No need to install anything beyond the Adobe Creative Cloud and a good text editor.
 
-2) All the developer-tasks, like 'clean', 'debug',... are automated using simple command line scripts. Mac and Windows versions are available.
+2) All the developer-tasks, like 'clean', 'debug',... are automated using human-readable, simple command line scripts. Mac and Windows versions are available.
 
 These scripts serve as a way to document the underlying mechanisms of CEP development and help build an understanding of the many moving parts of a CEP panel. 
 
