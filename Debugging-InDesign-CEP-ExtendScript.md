@@ -95,9 +95,9 @@ Notice that at the top of the file there is a line
 ```
 This is a crucial line. 
 
-It was auto-created by the CEPSparkerConfig application.
+It was auto-created by the SparkerConfig application.
 
-If you want to debug a panel that was not created by CEPSparkerConfig, you will have to add a very similar line to your main .jsx file.
+If you want to debug a panel that was not created by SparkerConfig, you will have to add a very similar line to your main .jsx file.
 
 As noted before, when the CEP panel will be launched, it will create an ExtendScript engine.
 
