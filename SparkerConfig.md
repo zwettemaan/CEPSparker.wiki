@@ -1,4 +1,4 @@
-_CEPSparkerConfig_ is an app written in Xojo.
+_SparkerConfig_ is an app written in Xojo.
 
 Xojo can be found here:
 
@@ -9,10 +9,10 @@ in the .zip file; there is no need to build this app yourself.
 
 I used Xojo so I could provide WYSIWYG apps for Mac and Windows. 
 
-Furthermore, _CEPSparkerConfig_ does not contain any 'secret sauce'. You can easily perform the same
+Furthermore, _SparkerConfig_ does not contain any 'secret sauce'. You can easily perform the same
 tasks manually.
 
-_CEPSparkerConfig_ will:
+_SparkerConfig_ will:
 
     - search the text files under _Templates_ for placeholder 
       patterns `$$PLACEHOLDER$$`
