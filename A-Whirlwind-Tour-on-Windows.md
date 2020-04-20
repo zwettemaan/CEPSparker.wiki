@@ -20,7 +20,7 @@ in the CEPSparker project folder.
 
 Double-click the
 ``` 
-Windows\CEPSparkerConfig.exe
+Windows\SparkerConfig.exe
 ```
 icon. You will now be presented with a table where you can configure some important values. 
 
