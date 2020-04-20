@@ -2,6 +2,10 @@
 
 Download and decompress the .zip file from GitHub:
 
+https://github.com/zwettemaan/CEPSparker/archive/release.zip
+
+or (if you want the absolutely latest, possibly unstable):
+
 https://github.com/zwettemaan/CEPSparker/archive/master.zip
 
 # Security issues
