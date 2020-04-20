@@ -11,7 +11,7 @@ project will trigger a few security measures.
 
 The initialSetupConfigApp.command script needs to be run first to avoid these issues.
 
-## De-quarantaine _CEPSparkerConfig_ and the \*.command scripts
+## De-quarantaine _SparkerConfig_ and the \*.command scripts
 
 Look in the _Mac_ subfolder.
 
@@ -25,9 +25,9 @@ Allow the script to run. Be careful - the buttons on the dialog that follows are
 positioned in unexpected places and it is easy to get confused and inadvertently 
 click the 'Cancel' button without noticing. Close the Terminal window afterwards.
 
-This script will 'de-quarantaine' _CEPSparkerConfig_ and the \*.command scripts, 
+This script will 'de-quarantaine' _SparkerConfig_ and the \*.command scripts, 
 telling Mac OS X it is OK to run them without setting up a protective sandbox. 
-If you forget to do this, _CEPSparkerConfig_ will end up running in a 'sandbox' 
+If you forget to do this, _SparkerConfig_ will end up running in a 'sandbox' 
 where it does not have access to the rest of the unzipped information, and nothing 
 will work.
 
@@ -35,7 +35,7 @@ will work.
 
 Double-click the
  
-    CEPSparkerConfig
+    SparkerConfig
 
 icon. You will now be presented with a table where you can configure some important values. 
 
